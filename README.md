@@ -1,4 +1,4 @@
-# SDNB Vaishnav College – Application Form
+# College – Application Form
 
 ## Project Description
 This project is a simple College Application Form created using HTML. It is designed to collect student personal details, educational information, parent details, and required documents.
